@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+note to self: populate this readme... one day.
+
 <!--
 **okpom/okpom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
